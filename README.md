@@ -23,7 +23,7 @@ Off-Grid Tracker is an academic demonstration project that explores location tra
 
 - **Frontend:** HTML, CSS,JavaScript
 - **Backend:** Python
-- Database:** MySQL
+- **Database:** MySQL
 - **Development Tool:** Visual Studio Code
 
 ## 5. Project Structure
