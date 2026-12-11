@@ -43,8 +43,7 @@ As a member of the development team, I contributed to the project by:
 - Assisting in integrating different sections of the application.
 - Testing the application interface and its demonstration features.
 - Identifying issues and helping improve the application.
-
-Contributing to project documentation and the final demonstration.
+- Contributing to project documentation and the final demonstration.
 ## 7. Learning Outcomes
 
 - Gained practical experience in web development.
