@@ -21,8 +21,9 @@ Off-Grid Tracker is an academic demonstration project that explores location tra
 
 ## 4. Technology Stack
 
-- **Frontend:** HTML, CSS
-- **Programming Language:** JavaScript (if used)
+- **Frontend:** HTML, CSS,JavaScript
+- **Backend:** Python
+- Database:** MySQL
 - **Development Tool:** Visual Studio Code
 
 ## 5. Project Structure
@@ -52,12 +53,7 @@ Off-Grid-Tracker/
 
 ## 8. Authors
 
-This project was collaboratively developed by a team of four members.
-
-- Member 1 – Frontend Development
-- Member 2 – User Dashboard
-- Member 3 – Admin Dashboard
-- Member 4 – Project Integration and Testing
+Guthula Meenakshi
 
 ## 9. Note
 
