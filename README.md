@@ -37,15 +37,14 @@ Off-Grid-Tracker/
 
 ## 6. My Contribution
 
-### As a team member, I contributed to the project through Project Integration and Testing.
+### Project Integration and Testing
 
-Assisted in integrating different sections of the project.
+As a member of the development team, I contributed to the project by:
+- Assisting in integrating different sections of the application.
+- Testing the application interface and its demonstration features.
+- Identifying issues and helping improve the application.
 
-Tested the application interface and demonstration features.
-
-Helped identify and resolve issues during development.
-
-Contributed to project documentation and the final demonstration.
+Contributing to project documentation and the final demonstration.
 ## 7. Learning Outcomes
 
 - Gained practical experience in web development.
