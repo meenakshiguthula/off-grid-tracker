@@ -1,67 +1,64 @@
-# Off-Grid Tracker – Real-Time Location Tracking System
+# Off-Grid Tracker
 
-## About the Project
+## 1. About the Project
 
-Off-Grid Tracker is a team-developed web application designed to support location tracking and user management in low or no-network environments. The system provides separate Admin and User dashboards, secure authentication, and location history management.
+Off-Grid Tracker is an academic demonstration project that explores location tracking and user management in low or no-network environments. It provides a web-based interface to demonstrate the proposed tracking concept.
 
-The project explores the use of GPS and IMU-based tracking to support location monitoring in areas with limited network connectivity.
-
-## Project Information
+## 2. Project Information
 
 - **Project Type:** Academic Team Project
 - **Team Size:** 4 Members
-- **Development Period:** April 2026
 - **Domain:** Web Development
+- **Project Status:** Demonstration Project
 
-## Key Features
+## 3. Features
 
-- Role-based Admin and User dashboards.
-- Secure user authentication.
-- Consent-based location monitoring.
-- GPS and IMU-based tracking.
-- Location history with timestamps.
-- MySQL database integration.
-- User and location management.
+- User and Admin dashboard interfaces.
+- Simple and user-friendly navigation.
+- Demonstration of location tracking concepts.
+- Location information display.
+- Conceptual approach to tracking in low-network environments.
 
-## Technology Stack
+## 4. Technology Stack
 
-Frontend - HTML, CSS, JavaScript 
-Backend - Python 
-Database - MySQL 
-Development Tools - VS Code 
+- **Frontend:** HTML, CSS
+- **Programming Language:** JavaScript (if used)
+- **Development Tool:** Visual Studio Code
 
-## Project Structure
+## 5. Project Structure
 
 ```text
 Off-Grid-Tracker/
 │
-├── index.html       # Main project file containing the application
-│
-└── README.md        # Project overview, features, and documentation
+├── index.html    # Main project implementation
+└── README.md     # Project documentation
+```
 
+## 6. My Contribution
 
-## My Contribution
+### Project Integration and Testing
 
-This project was developed collaboratively by a team of four members.
+- Assisted in integrating different sections of the project.
+- Tested the application interface and demonstration features.
+- Identified and helped resolve issues during development.
+- Contributed to project documentation and the final demonstration.
 
-**My role:** ## Project Integration and Testing
+## 7. Learning Outcomes
 
-- Assisted in integrating different sections of the Off-Grid Tracker project.
-- Tested the application interface and its demonstration features.
-- Identified and helped resolve issues during project development.
-- Contributed to project documentation and the final project presentation.
+- Gained practical experience in web development.
+- Improved understanding of user interface design.
+- Developed teamwork and collaboration skills.
+- Understood the importance of application testing and integration.
 
-## Learning Outcomes
+## 8. Authors
 
-- Understanding role-based web application development.
-- Working with database integration.
-- Exploring GPS and IMU-based tracking.
-- Gaining experience in collaborative project development.
+This project was collaboratively developed by a team of four members.
 
-## Author
+- Member 1 – Frontend Development
+- Member 2 – User Dashboard
+- Member 3 – Admin Dashboard
+- Member 4 – Project Integration and Testing
 
-Guthula Meenakshi
+## 9. Note
 
-## Note
-
-This repository contains an individually maintained copy of the team's academic project. The original project was developed collaboratively by four members.
+This repository is an individually maintained GitHub copy of the team's collaborative academic project. The project demonstrates the proposed concept and is not a fully deployed production system.
