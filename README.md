@@ -37,13 +37,15 @@ Off-Grid-Tracker/
 
 ## 6. My Contribution
 
-### Project Integration and Testing
+### As a team member, I contributed to the project through Project Integration and Testing.
 
-- Assisted in integrating different sections of the project.
-- Tested the application interface and demonstration features.
-- Identified and helped resolve issues during development.
-- Contributed to project documentation and the final demonstration.
+Assisted in integrating different sections of the project.
 
+Tested the application interface and demonstration features.
+
+Helped identify and resolve issues during development.
+
+Contributed to project documentation and the final demonstration.
 ## 7. Learning Outcomes
 
 - Gained practical experience in web development.
@@ -51,7 +53,7 @@ Off-Grid-Tracker/
 - Developed teamwork and collaboration skills.
 - Understood the importance of application testing and integration.
 
-## 8. Authors
+## 8. Author
 
 Guthula Meenakshi
 
